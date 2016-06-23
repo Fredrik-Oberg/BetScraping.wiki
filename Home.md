@@ -1,1 +1,2 @@
-Welcome to the BetScraping wiki!
+Welcome to the BetScraping wiki
+
